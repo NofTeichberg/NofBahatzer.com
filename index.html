@@ -613,7 +613,7 @@
 
   .modal-box {
     background: var(--beige-light);
-    max-width: 760px;
+    max-width: 460px;
     width: 100%;
     max-height: calc(100vh - 40px);
     overflow-y: auto;
@@ -625,7 +625,7 @@
   /* Split popup: two separate topic cards, side by side; stacked on mobile */
   .modal-split {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     gap: 18px;
     margin-top: 4px;
   }
@@ -696,14 +696,11 @@
     direction: ltr;
   }
   .modal-phone:hover { color: var(--green); }
-  /* keep both CTAs on the same line on desktop (hiring card has a phone line under its button) */
-  .modal-panel:first-child .modal-cta { margin-bottom: 42px; }
 
   @media (max-width: 640px) {
     .modal-box { padding: 52px 16px 16px; }
     .modal-split { grid-template-columns: 1fr; gap: 14px; }
     .modal-panel { padding: 22px 18px 20px; }
-    .modal-panel:first-child .modal-cta { margin-bottom: 0; }
     .modal-panel h2 { font-size: 23px; }
   }
 
@@ -799,7 +796,7 @@
   </div>
 </div>
 
-<!-- P5.2 — Accessible split announcement modal (Friday bookings + hiring), auto-opened once per session -->
+<!-- P5.2 — Accessible announcement modal (Friday bookings), auto-opened once per session -->
 <div
   class="modal-backdrop"
   id="hiringBackdrop"
@@ -830,26 +827,6 @@
           target="_blank"
           rel="noopener noreferrer"
         >שריינו לכם מקום לשישי הקרוב</a>
-      </section>
-
-      <!-- Panel 2: Hiring -->
-      <section class="modal-panel" aria-labelledby="hiringTitle">
-        <p class="modal-eyebrow" aria-hidden="true">מצטרפים לצוות שלנו</p>
-        <h2 id="hiringTitle">דרושים/ות מלצרים/ות</h2>
-        <p>
-          אחרי צבא? מחפשים מקום שכיף לעבוד בו?<br>
-          אנחנו מחפשים אנשים טובים שיצטרפו לצוות שלנו!<br>
-          שכר ותנאים מעולים, סביבת עבודה צעירה, חמה ומשפחתית.<br>
-          <strong>משמרות סופ״ש חובה.</strong>
-        </p>
-        <a
-          id="modalWhatsappLink"
-          class="modal-cta"
-          href="https://api.whatsapp.com/send?phone=972548152452&text=%D7%94%D7%99%D7%99%20%D7%99%D7%A2%D7%9C%2C%20%D7%A8%D7%90%D7%99%D7%AA%D7%99%20%D7%91%D7%90%D7%AA%D7%A8%20%D7%A9%D7%90%D7%AA%D7%9D%20%D7%9E%D7%92%D7%99%D7%99%D7%A1%D7%99%D7%9D%20%D7%9E%D7%9C%D7%A6%D7%A8%D7%99%D7%9D/%D7%95%D7%AA%20%F0%9F%99%82"
-          target="_blank"
-          rel="noopener noreferrer"
-        >לפרטים ושליחת מועמדות בוואטסאפ</a>
-        <a class="modal-phone" href="tel:+972548152452" aria-label="התקשרו: 054-815-2452">054-815-2452</a>
       </section>
 
     </div>
@@ -1090,7 +1067,7 @@
     </div>
     <nav class="footer-links" aria-label="קישורים — צור קשר ורשתות חברתיות">
       <a href="tel:0542364455" aria-label="התקשרו אלינו: 054-236-4455">054-236-4455</a>
-      <a href="https://api.whatsapp.com/send?phone=9720542364455" target="_blank" rel="noopener noreferrer" aria-label="שלחו הודעה בוואטסאפ">וואטסאפ</a>
+      <a href="https://api.whatsapp.com/send?phone=972542364455" target="_blank" rel="noopener noreferrer" aria-label="שלחו הודעה בוואטסאפ">וואטסאפ</a>
       <a href="https://www.instagram.com/nof_bahatzer/" target="_blank" rel="noopener noreferrer" aria-label="עמוד אינסטגרם של נוף בחצר">אינסטגרם</a>
       <a href="https://www.facebook.com/NofBahatzer" target="_blank" rel="noopener noreferrer" aria-label="עמוד פייסבוק של נוף בחצר">פייסבוק</a>
       <a href="https://ul.waze.com/ul?place=ChIJeQuFI0c3HRURw18fzwSKnC8&ll=32.13455860%2C34.90013280&navigate=yes" target="_blank" rel="noopener noreferrer" aria-label="ניווט ב-Waze אל נוף בחצר">ניווט</a>
@@ -1155,10 +1132,10 @@
   dismissBtn.addEventListener('click', closeModal);
 
   // Auto-open once per session with slight delay
-  if (!sessionStorage.getItem('announcePopupSeen_v2')) {
+  if (!sessionStorage.getItem('announcePopupSeen_v3')) {
     setTimeout(function () {
       openModal();
-      sessionStorage.setItem('announcePopupSeen_v2', '1');
+      sessionStorage.setItem('announcePopupSeen_v3', '1');
     }, 800);
   }
 }());
