@@ -827,7 +827,7 @@
           href="https://ontopo.co.il/nofbahatzer?source=homepage"
           target="_blank"
           rel="noopener noreferrer"
-        >שריינו לכם מקום לשישי הקרוב</a>
+        >שריינו לכם מקום לשישי הקרוב</a></section><!-- Panel 2: Morning bookings --><section class="modal-panel" aria-labelledby="morningTitle"><p class="modal-eyebrow" aria-hidden="true">חדש בבוקר</p><h2 id="morningTitle">מעכשיו ניתן להזמין מקומות גם לבוקר</h2><a class="modal-cta" href="https://ontopo.co.il/nofbahatzer?source=homepage" target="_blank" rel="noopener noreferrer">הזמנת מקום</a>
       </section>
 
     </div>
@@ -1135,10 +1135,10 @@
   dismissBtn.addEventListener('click', closeModal);
 
   // Auto-open once per session with slight delay
-  if (!sessionStorage.getItem('announcePopupSeen_v3')) {
+  if (!sessionStorage.getItem('announcePopupSeen_v4')) {
     setTimeout(function () {
       openModal();
-      sessionStorage.setItem('announcePopupSeen_v3', '1');
+      sessionStorage.setItem('announcePopupSeen_v4', '1');
     }, 800);
   }
 }());
