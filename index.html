@@ -818,7 +818,7 @@
         <p class="modal-eyebrow" aria-hidden="true">חדש בשישי</p>
         <h2 id="fridayTitle">פותחים את יום שישי איתנו!</h2>
         <p>
-          מעכשיו ניתן להזמין מקום מראש גם בימי שישי, בין השעות <strong dir="ltr" style="white-space:nowrap;">08:00–12:00</strong>.<br>
+          מעכשיו ניתן להזמין מקום מראש גם בימי שישי, בין השעות <strong dir="ltr" style="white-space:nowrap;">08:00–14:00</strong>.<br>
           כמו תמיד, אפשר להגיע גם באופן ספונטני על בסיס מקום פנוי, אבל מומלץ לשריין מקום מראש.<br>
           שימו לב, בימי שישי אנחנו נסגרים בשעה 16:00.
         </p>
@@ -1135,10 +1135,10 @@
   dismissBtn.addEventListener('click', closeModal);
 
   // Auto-open once per session with slight delay
-  if (!sessionStorage.getItem('announcePopupSeen_v4')) {
+  if (!sessionStorage.getItem('announcePopupSeen_v5')) {
     setTimeout(function () {
       openModal();
-      sessionStorage.setItem('announcePopupSeen_v4', '1');
+      sessionStorage.setItem('announcePopupSeen_v5', '1');
     }, 800);
   }
 }());
